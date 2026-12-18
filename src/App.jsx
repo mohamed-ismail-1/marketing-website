@@ -16,7 +16,7 @@ function App() {
         <div className="nav-container">
           {/* Brand Logo */}
           <Link to="/" className="nav-logo">
-            Growth<span>Pulse</span>
+            Growth<span>Pulse Company</span>
           </Link>
 
           {/* Navigation Links */}
