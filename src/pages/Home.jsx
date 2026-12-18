@@ -12,6 +12,7 @@ function Home() {
           <h1 className="hero-title">
             Scale Your Brand With <span>Measurable Growth</span>
           </h1>
+          <h2>Aug-batch demo project</h2>
           <p className="hero-subtitle">
             We help ambitious businesses turn clicks into loyal customers through
             high-converting campaigns, SEO, and performance marketing.
