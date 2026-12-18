@@ -1,60 +1,83 @@
+
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './Service.css';
 
 function Service() {
+
   const services = [
     {
       id: 1,
       icon: '📈',
-      title: 'Search Engine Optimization (SEO)',
-      description:
-        'Capture high-intent organic traffic and dominate search rankings with technical optimization and authority link building.',
+      number: '01',
+      title: 'Search Engine Optimization',
+      description: 'Improve your online visibility, attract quality organic traffic and achieve higher search engine rankings.',
       deliverables: [
-        'Technical Site Audits & Fixes',
+        'Technical Website Audits',
         'Keyword & Competitor Research',
-        'On-Page & Content Optimization',
-        'Monthly Ranking & Traffic Reports',
+        'On-Page SEO Optimization',
+        'Monthly Performance Reports',
       ],
     },
     {
       id: 2,
       icon: '🎯',
-      title: 'Paid Acquisition (PPC & Social Ads)',
-      description:
-        'Scale customer acquisition rapidly across Google, Meta, and LinkedIn with high-converting ad creative and strict ROI tracking.',
+      number: '02',
+      title: 'Paid Advertising',
+      description: 'Reach your ideal audience through strategic advertising campaigns designed to generate measurable results.',
       deliverables: [
-        'Campaign Architecture & Setup',
-        'A/B Ad Copy & Creative Testing',
-        'Conversion & Pixel Tracking',
-        'Weekly Bid & Budget Optimization',
+        'Google & Social Media Ads',
+        'Campaign Setup & Management',
+        'Ad Creative & A/B Testing',
+        'Conversion Tracking',
       ],
     },
     {
       id: 3,
       icon: '✍️',
-      title: 'Content & Brand Marketing',
-      description:
-        'Turn cold prospects into loyal buyers with persuasive storytelling, educational blogs, and high-converting landing pages.',
+      number: '03',
+      title: 'Content & Branding',
+      description: 'Build a powerful brand identity with meaningful content that attracts, engages and converts your audience.',
       deliverables: [
-        'Editorial Content Calendar',
-        'SEO Blog Articles & Whitepapers',
+        'Content Strategy',
+        'SEO Blog Writing',
         'Landing Page Copywriting',
-        'Email Nurture Sequences',
+        'Email Marketing',
       ],
     },
     {
       id: 4,
       icon: '📊',
-      title: 'Conversion Rate Optimization (CRO)',
-      description:
-        'Get more leads and sales from your existing traffic by removing friction across your website and checkout funnels.',
+      number: '04',
+      title: 'Conversion Optimization',
+      description: 'Transform more website visitors into customers through smart design, user experience and data-driven improvements.',
       deliverables: [
-        'User Behavior & Heatmap Analysis',
-        'Funnel Drop-Off Diagnostics',
-        'Split Testing & UI Improvements',
-        'Page Speed & Mobile Optimization',
+        'User Experience Analysis',
+        'Conversion Funnel Analysis',
+        'A/B Testing',
+        'Website Performance Optimization',
       ],
+    },
+  ];
+
+  const steps = [
+    {
+      number: '01',
+      title: 'Discover',
+      description: 'We understand your business, analyze your goals and identify opportunities for growth.',
+      icon: '🔍',
+    },
+    {
+      number: '02',
+      title: 'Strategize',
+      description: 'Our team develops a customized strategy and launches campaigns focused on your objectives.',
+      icon: '🚀',
+    },
+    {
+      number: '03',
+      title: 'Grow',
+      description: 'We monitor results, optimize performance and continuously scale your business.',
+      icon: '📈',
     },
   ];
 
@@ -63,10 +86,10 @@ function Service() {
       name: 'Starter',
       price: '$1,500',
       period: '/month',
-      desc: 'Ideal for startups building a steady inbound pipeline.',
+      desc: 'Everything you need to establish your digital presence.',
       features: [
         'Core SEO Optimization',
-        '1 Paid Ad Channel Management',
+        '1 Paid Advertising Channel',
         'Monthly Performance Report',
         'Email Support',
       ],
@@ -76,25 +99,26 @@ function Service() {
       name: 'Growth',
       price: '$3,200',
       period: '/month',
-      desc: 'Best for scaling brands ready to dominate their market.',
+      desc: 'Powerful marketing solutions for growing businesses.',
       features: [
-        'Full-Stack SEO & Content (4 Blogs/mo)',
-        'Google & Meta Ads Management',
-        'Landing Page CRO Testing',
+        'Advanced SEO & Content',
+        'Google & Meta Ads',
+        'Landing Page Optimization',
         'Bi-Weekly Strategy Calls',
+        'Priority Support',
       ],
       featured: true,
     },
     {
-      name: 'Scale',
+      name: 'Enterprise',
       price: 'Custom',
       period: '',
-      desc: 'Dedicated growth team for high-volume enterprises.',
+      desc: 'A complete growth solution tailored to your business.',
       features: [
-        'Omnichannel Paid Acquisition',
-        'Custom Content & PR Campaigns',
-        'Live Analytics Dashboard',
-        'Dedicated Slack Channel & Manager',
+        'Omnichannel Marketing',
+        'Custom Content Campaigns',
+        'Advanced Analytics',
+        'Dedicated Account Manager',
       ],
       featured: false,
     },
@@ -102,108 +126,262 @@ function Service() {
 
   return (
     <div className="service-page">
-      {/* Header Section */}
+
+      {/* HERO SECTION */}
       <section className="service-hero">
-        <span className="service-badge">Our Capabilities</span>
-        <h1>
-          Full-Funnel Marketing Built for <span>ROI</span>
-        </h1>
-        <p>
-          From attracting qualified visitors to converting them into repeat
-          customers, we build end-to-end growth engines tailored to your goals.
-        </p>
+        <div className="hero-content">
+          <span className="service-badge">
+            <span className="badge-dot"></span>
+            WHAT WE DO
+          </span>
+
+          <h1>
+            We Build Digital
+            <span> Experiences </span>
+            That Drive Growth.
+          </h1>
+
+          <p>
+            Smart strategies, creative solutions and powerful digital
+            marketing services to help your business stand out,
+            connect with customers and grow faster.
+          </p>
+
+          <div className="hero-buttons">
+            <Link to="/contact" className="hero-btn">
+              Explore Our Services <span>↗</span>
+            </Link>
+            <a href="#our-services" className="hero-text-link">
+              Discover More ↓
+            </a>
+          </div>
+
+          <div className="hero-stats">
+            <div>
+              <h3>360°</h3>
+              <p>Marketing Solutions</p>
+            </div>
+            <div>
+              <h3>100%</h3>
+              <p>Growth Focused</p>
+            </div>
+            <div>
+              <h3>24/7</h3>
+              <p>Digital Presence</p>
+            </div>
+          </div>
+        </div>
+
+        <div className="hero-visual">
+          <div className="visual-circle circle-one"></div>
+          <div className="visual-circle circle-two"></div>
+
+          <div className="visual-card main-visual-card">
+            <span className="visual-icon">📊</span>
+            <p>Digital Growth</p>
+            <h2>Smarter Marketing.</h2>
+            <h2 className="gradient-text">Better Results.</h2>
+
+            <div className="visual-chart">
+              <div style={{ height: '35%' }}></div>
+              <div style={{ height: '55%' }}></div>
+              <div style={{ height: '45%' }}></div>
+              <div style={{ height: '75%' }}></div>
+              <div style={{ height: '65%' }}></div>
+              <div style={{ height: '95%' }}></div>
+            </div>
+
+            <div className="chart-footer">
+              <span>Performance</span>
+              <span>Growth Focused ↗</span>
+            </div>
+          </div>
+
+          <div className="floating-card floating-top">
+            <span>✨</span>
+            Creative Strategy
+          </div>
+
+          <div className="floating-card floating-bottom">
+            <span>🚀</span>
+            Business Growth
+          </div>
+        </div>
       </section>
 
-      {/* Detailed Services Grid */}
-      <section className="services-list-section">
+      {/* SERVICES */}
+      <section className="services-list-section" id="our-services">
+
+        <div className="service-section-heading">
+          <span className="section-label">OUR EXPERTISE</span>
+          <h2>
+            Everything Your Business
+            <span> Needs to Grow.</span>
+          </h2>
+          <p>
+            Comprehensive digital solutions designed to turn your
+            business goals into measurable success.
+          </p>
+        </div>
+
         <div className="services-detail-grid">
           {services.map((service) => (
-            <div key={service.id} className="service-detail-card">
-              <div className="service-card-top">
+            <div className="service-detail-card" key={service.id}>
+
+              <div className="service-card-header">
                 <span className="service-icon">{service.icon}</span>
-                <h2>{service.title}</h2>
-                <p>{service.description}</p>
+                <span className="service-number">{service.number}</span>
               </div>
+
+              <h3>{service.title}</h3>
+
+              <p className="service-description">
+                {service.description}
+              </p>
+
+              <div className="deliverables-heading">
+                WHAT'S INCLUDED
+              </div>
+
               <ul className="deliverables-list">
                 {service.deliverables.map((item, index) => (
-                  <li key={index}>✓ {item}</li>
+                  <li key={index}>
+                    <span className="check-icon">✓</span>
+                    {item}
+                  </li>
                 ))}
               </ul>
+
+              <Link to="/contact" className="service-card-link">
+                Let's Discuss <span>↗</span>
+              </Link>
+
             </div>
           ))}
         </div>
       </section>
 
-      {/* How We Work (3-Step Process) */}
+      {/* PROCESS */}
       <section className="process-section">
-        <div className="section-heading">
-          <h2>How We Work</h2>
-          <p>A proven framework that takes you from audit to scale.</p>
+
+        <div className="service-section-heading">
+          <span className="section-label">OUR PROCESS</span>
+          <h2>
+            From Ideas to
+            <span> Impact.</span>
+          </h2>
+          <p>
+            A simple, transparent and result-oriented approach
+            to building your digital success.
+          </p>
         </div>
 
         <div className="process-grid">
-          <div className="process-step">
-            <span className="step-number">01</span>
-            <h3>Audit & Discovery</h3>
-            <p>
-              We analyze your current funnel, competitors, and analytics to find
-              immediate growth opportunities.
-            </p>
-          </div>
-          <div className="process-step">
-            <span className="step-number">02</span>
-            <h3>Strategy & Launch</h3>
-            <p>
-              We build custom campaigns, tracking setups, and landing pages
-              aligned with your revenue targets.
-            </p>
-          </div>
-          <div className="process-step">
-            <span className="step-number">03</span>
-            <h3>Optimize & Scale</h3>
-            <p>
-              Using live conversion data, we double down on winning channels and
-              cut wasted ad spend.
-            </p>
-          </div>
+          {steps.map((step, index) => (
+            <div className="process-step" key={step.number}>
+
+              <div className="process-top">
+                <span className="process-number">{step.number}</span>
+                <span className="process-icon">{step.icon}</span>
+              </div>
+
+              <h3>{step.title}</h3>
+
+              <p>{step.description}</p>
+
+              {index !== 2 && (
+                <span className="process-arrow">→</span>
+              )}
+
+            </div>
+          ))}
         </div>
       </section>
 
-      {/* Pricing Tiers */}
+      {/* PRICING */}
       <section className="pricing-section">
-        <div className="section-heading">
-          <h2>Transparent Packages</h2>
-          <p>Flexible monthly retainers with no hidden fees.</p>
+
+        <div className="service-section-heading">
+          <span className="section-label">OUR PRICING</span>
+          <h2>
+            Plans That Fit Your
+            <span> Ambition.</span>
+          </h2>
+          <p>
+            Flexible marketing packages designed for every
+            stage of your business journey.
+          </p>
         </div>
 
         <div className="pricing-grid">
+
           {packages.map((pkg, index) => (
             <div
               key={index}
               className={`pricing-card ${pkg.featured ? 'featured' : ''}`}
             >
-              {pkg.featured && <span className="popular-tag">Most Popular</span>}
-              <h3>{pkg.name}</h3>
+
+              {pkg.featured && (
+                <span className="popular-tag">MOST POPULAR</span>
+              )}
+
+              <div className="pricing-top">
+                <span className="pricing-icon">
+                  {index === 0 ? '🌱' : index === 1 ? '🚀' : '👑'}
+                </span>
+                <h3>{pkg.name}</h3>
+                <p className="pkg-desc">{pkg.desc}</p>
+              </div>
+
               <div className="price-tag">
                 {pkg.price}
                 <span>{pkg.period}</span>
               </div>
-              <p className="pkg-desc">{pkg.desc}</p>
+
+              <div className="pricing-divider"></div>
+
+              <p className="features-title">PLAN INCLUDES</p>
+
               <ul className="pkg-features">
                 {pkg.features.map((feat, i) => (
-                  <li key={i}>✓ {feat}</li>
+                  <li key={i}>
+                    <span>✓</span> {feat}
+                  </li>
                 ))}
               </ul>
+
               <Link
                 to="/contact"
-                className={pkg.featured ? 'btn-primary full-width' : 'btn-secondary full-width'}
+                className={`pricing-btn ${pkg.featured ? 'primary-pricing-btn' : ''}`}
               >
-                Get Started
+                Get Started <span>↗</span>
               </Link>
+
             </div>
           ))}
+
         </div>
       </section>
+
+      {/* CTA */}
+      <section className="service-cta">
+        <div className="cta-content">
+          <span>READY TO GROW?</span>
+          <h2>
+            Let's Build Something
+            <br />
+            <span>Amazing Together.</span>
+          </h2>
+          <p>
+            Your next big opportunity starts with the right strategy.
+            Let's make it happen.
+          </p>
+          <Link to="/contact" className="cta-btn">
+            Start Your Project <span>↗</span>
+          </Link>
+        </div>
+      </section>
+
     </div>
   );
 }
