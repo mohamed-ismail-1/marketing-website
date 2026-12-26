@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import './Home.css';
+import Explorevehiclecategories from './Explorevehiclecategories';
 
 function Home() {
   return (
@@ -27,7 +28,7 @@ function Home() {
           </div>
         </div>
       </section>
-
+      <Explorevehiclecategories />
       {/* Metrics / Social Proof Section */}
       <section className="stats-section">
         <div className="stat-item">
